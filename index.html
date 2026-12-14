@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Una sorpresa especial para Cristine.">
+  <title>Una sorpresa para Cristine</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080c16;--panel:#111a2b;--muted:#aebbd0;--red:#ff4058;--blue:#39a9ff;--white:#f8fbff}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 15% 15%,#17345b 0,transparent 38%),radial-gradient(ellipse at 85% 18%,#541b36 0,transparent 34%),linear-gradient(145deg,#080c16,#10172a 58%,#080c16);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--white);display:grid;place-items:center;padding:26px;overflow-x:hidden}
+    body:before,body:after{content:"";position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(80px);opacity:.2;pointer-events:none;z-index:-1}body:before{background:var(--blue);left:-180px;bottom:-160px}body:after{background:var(--red);right:-190px;top:-150px}
+    .shell{width:min(900px,100%);position:relative}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;color:#d7e4f7;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase}.brand{display:flex;align-items:center;gap:10px;font-weight:800}.joy{display:flex;gap:4px}.joy i{display:block;width:10px;height:25px;border-radius:9px}.joy i:first-child{background:var(--blue)}.joy i:last-child{background:var(--red)}.tag{border:1px solid #ffffff26;border-radius:999px;padding:8px 12px;color:#b9c9df;letter-spacing:.12em}
+    .panel{position:relative;border:1px solid #ffffff20;border-radius:30px;background:linear-gradient(145deg,#17243aee,#0c1322f2);box-shadow:0 28px 90px #0008;overflow:hidden;padding:clamp(25px,6vw,64px);text-align:center}.panel:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,#39a9ff0c,transparent 35%,#ff40580c);pointer-events:none}.content{position:relative;z-index:1}.eyebrow{color:#9db5d5;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}.title{font-size:clamp(2.35rem,7vw,5rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 16px;font-weight:900}.gradient{background:linear-gradient(100deg,#fff 10%,#a8dfff 48%,#ff9eae 92%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:570px;margin:0 auto;color:#bdc9da;line-height:1.7;font-size:clamp(1rem,2vw,1.15rem)}
+    .orb{height:190px;max-width:440px;margin:30px auto 28px;position:relative;display:grid;place-items:center}.console{width:min(330px,80%);height:150px;border:7px solid #eaf2ff;border-radius:26px;background:linear-gradient(135deg,#1b2941,#0c1425);box-shadow:0 18px 45px #0008;display:grid;place-items:center;position:relative;transform:perspective(500px) rotateX(5deg)}.screen{width:74%;height:76%;border-radius:13px;background:radial-gradient(circle at 50% 35%,#254a6d,#101b2d 70%);display:grid;place-items:center;border:1px solid #ffffff26}.gift{font-size:4.2rem;filter:drop-shadow(0 8px 12px #0008);animation:bob 2.3s ease-in-out infinite}.rail{position:absolute;top:13px;bottom:13px;width:30px;border-radius:14px}.rail.left{left:-23px;background:linear-gradient(#54c5ff,#1878df)}.rail.right{right:-23px;background:linear-gradient(#ff6978,#d91e43)}.spark{position:absolute;color:#9bdcff;font-size:1.4rem;animation:twinkle 2s ease-in-out infinite}.s1{left:7%;top:20%}.s2{right:8%;top:12%;animation-delay:.7s}.s3{right:16%;bottom:8%;animation-delay:1.1s}
+    button{appearance:none;border:0;cursor:pointer;color:white;font:800 .95rem inherit;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:18px 28px;background:linear-gradient(100deg,#168ee8,#385dff 52%,#ed315b);box-shadow:0 10px 30px #247fe655;transition:transform .2s,filter .2s}button:hover{transform:translateY(-2px);filter:brightness(1.12)}button:focus-visible{outline:3px solid white;outline-offset:4px}.hint{color:#8294ad;font-size:.8rem;margin-top:16px}.screen-section{display:none}.screen-section.active{display:block;animation:appear .65s ease both}.video-wrap{margin:28px auto 0;max-width:760px;border:1px solid #ffffff25;border-radius:20px;overflow:hidden;background:#05070c;box-shadow:0 18px 50px #0009}.video-wrap video{display:block;width:100%;max-height:65vh;background:#05070c}.video-note{font-size:.84rem;color:#9fb0c8;margin-top:12px}.game-mark{font-weight:950;font-size:clamp(2rem,6vw,4rem);letter-spacing:-.06em;line-height:1.02;margin:22px 0 14px}.game-mark span{display:block;color:#a9dfff}.pill{display:inline-block;margin-top:12px;border:1px solid #ffffff2b;background:#ffffff0c;padding:9px 14px;border-radius:999px;color:#c9d7e9;font-size:.8rem}.footer{color:#74849c;text-align:center;font-size:.72rem;margin-top:16px;letter-spacing:.05em}
+    @keyframes bob{50%{transform:translateY(-9px) rotate(-3deg)}}@keyframes twinkle{50%{opacity:.25;transform:scale(.7)}}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @media(max-width:560px){body{padding:14px}.top{font-size:.65rem}.tag{font-size:.6rem}.panel{border-radius:23px}.orb{height:160px}.console{height:125px}.footer{line-height:1.5}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><div class="brand"><span class="joy"><i></i><i></i></span> GIFT EXPERIENCE</div><div class="tag">SPECIAL DELIVERY · 01</div></header>
+    <section class="panel">
+      <div class="content">
+        <section id="welcome" class="screen-section active" aria-labelledby="welcome-title">
+          <div class="eyebrow">Una sorpresa preparada para ti</div>
+          <h1 class="title" id="welcome-title">¡Hola,<br><span class="gradient">Cristine!</span></h1>
+          <p class="lead">Hay regalos que no necesitan envoltura. Solo un poquito de emoción… y una buena entrega.</p>
+          <div class="orb" aria-hidden="true"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><div class="console"><div class="rail left"></div><div class="rail right"></div><div class="screen"><div class="gift">🎁</div></div></div></div>
+          <button id="openBtn" type="button">Descubrir mi regalo <span aria-hidden="true">→</span></button>
+          <div class="hint">Toca el botón cuando estés lista.</div>
+        </section>
+        <section id="videoScreen" class="screen-section" aria-labelledby="video-title">
+          <div class="eyebrow">Entrega especial en curso</div>
+          <h2 class="title" id="video-title">¡Un regalo<br><span class="gradient">va en camino!</span></h2>
+          <div class="video-wrap"><video id="giftVideo" playsinline controls preload="metadata"><source src="entrega-mii.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video></div>
+          <p class="video-note">Dale al play si no comienza automáticamente. 🔊</p>
+          <button id="revealBtn" type="button" style="margin-top:18px;display:none">Ver la sorpresa final ✨</button>
+        </section>
+        <section id="finalScreen" class="screen-section" aria-labelledby="final-title">
+          <div class="eyebrow">¡Sorpresa desbloqueada!</div>
+          <div class="orb" aria-hidden="true" style="margin-bottom:4px"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><div class="console"><div class="rail left"></div><div class="rail right"></div><div class="screen"><div class="gift">🏝️</div></div></div></div>
+          <h2 class="game-mark" id="final-title"><span>¡A JUGAR,</span> CRISTINE!</h2>
+          <p class="lead">Tu próximo destino: diversión, desafíos y muchas competencias.</p>
+          <div class="pill">🎮 NINTENDO SWITCH SPORTS RESORT · NINTENDO SWITCH 2</div>
+          <p class="lead" style="margin-top:24px;font-weight:750;color:#f2f7ff">¡Que comiencen los juegos!</p>
+          <button id="againBtn" type="button" style="margin-top:24px;background:linear-gradient(100deg,#273b58,#465a78);box-shadow:none">Volver a ver el video ↻</button>
+        </section>
+      </div>
+    </section>
+    <div class="footer">UNA PEQUEÑA SORPRESA DE AMIGO SECRETO · HECHA CON CARIÑO Y ESPÍRITU GAMER</div>
+  </main>
+  <script>
+    const screens = ['welcome','videoScreen','finalScreen'];
+    const show = id => { screens.forEach(s => document.getElementById(s).classList.toggle('active', s === id)); };
+    const video = document.getElementById('giftVideo');
+    const reveal = document.getElementById('revealBtn');
+    document.getElementById('openBtn').addEventListener('click', async () => {
+      show('videoScreen');
+      try { await video.play(); } catch (_) { /* Algunos móviles requieren un segundo toque en play. */ }
+    });
+    video.addEventListener('ended', () => { reveal.style.display = 'inline-block'; });
+    reveal.addEventListener('click', () => show('finalScreen'));
+    document.getElementById('againBtn').addEventListener('click', () => {
+      video.pause(); video.currentTime = 0; reveal.style.display = 'none'; show('videoScreen');
+    });
+  </script>
+</body>
+</html>
