@@ -37,7 +37,7 @@
           <h2 class="title" id="video-title">¡Un regalo<br><span class="gradient">va en camino!</span></h2>
           <div class="video-wrap"><video id="giftVideo" playsinline controls preload="metadata"><source src="entrega-mii.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video></div>
           <p class="video-note">Dale al play si no comienza automáticamente. 🔊</p>
-          <button id="revealBtn" type="button" style="margin-top:18px;display:none">Ver la sorpresa final ✨</button>
+          <button id="revealBtn" type="button" style="margin-top:18px;display:none">Revelar mi regalo ✨</button>
         </section>
         <section id="finalScreen" class="screen-section" aria-labelledby="final-title">
           <div class="eyebrow">¡Sorpresa desbloqueada!</div>
@@ -62,7 +62,10 @@
       try { await video.play(); } catch (_) { /* Algunos móviles requieren un segundo toque en play. */ }
     });
     video.addEventListener('ended', () => { reveal.style.display = 'inline-block'; });
-    reveal.addEventListener('click', () => show('finalScreen'));
+    reveal.addEventListener('click', () => {
+      // Abre la ficha oficial de la edición digital en Nintendo eShop.
+      window.location.assign('https://www.nintendo.com/es-mx/store/products/nintendo-switch-sports-resort-switch-2/');
+    });
     document.getElementById('againBtn').addEventListener('click', () => {
       video.pause(); video.currentTime = 0; reveal.style.display = 'none'; show('videoScreen');
     });
